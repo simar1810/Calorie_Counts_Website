@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wellnessz.caloriecounts",
+      "sha256_cert_fingerprints": [
+        "44:90:CF:62:65:06:E1:26:CE:E8:31:32:B5:B2:D4:F6:47:7D:EA:94:FD:B9:8D:DC:F9:B7:DB:3A:AE:CD:15:1F"
+      ]
+    }
+  }
+]
